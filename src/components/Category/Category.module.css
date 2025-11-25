@@ -1,0 +1,28 @@
+.category {
+    margin-bottom: 30px;
+    border: 3px solid transparent; /* Aumentado */
+    border-image-slice: 1;
+    /* Novo gradiente de cores neon para a borda */
+    border-image-source: linear-gradient(to right, #FF00FF, #00FFFF); 
+    
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.1); /* Sombra suave para profundidade */
+}
+
+.category h2 {
+    color: #FF00FF; /* Cor de destaque neon */
+    margin-top: -10px; 
+    margin-bottom: 15px;
+    font-size: 1.8rem; 
+    display: inline-block;
+    background-color: #1A1A1A; /* Mesma cor do container para "esconder" a borda */
+    padding: 0 10px; 
+    text-shadow: 0 0 3px #FF00FF;
+}
+
+.cardContainer {
+    display: flex;
+    gap: 15px; 
+    overflow-x: auto; 
+    padding-bottom: 10px; 
+}

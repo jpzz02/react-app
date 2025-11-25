@@ -1,0 +1,46 @@
+{
+  "games": [
+    {
+      "id": "l2k9KD-0xOs",
+      "title": "Trailer Oficial: Cyberpunk 2077 - Phantom Liberty",
+      "url": "https://www.youtube.com/watch?v=l2k9KD-0xOs",
+      "cover": "https://img.youtube.com/vi/l2k9KD-0xOs/maxresdefault.jpg",
+      "category": "Lançamentos e Trailers"
+    },
+    {
+      "id": "32B49jEZKe4",
+      "title": "Gameplay de Elden Ring: Chefes e Exploração",
+      "url": "https://www.youtube.com/watch?v=32B49jEZKe4",
+      "cover": "https://img.youtube.com/vi/32B49jEZKe4/maxresdefault.jpg",
+      "category": "Lançamentos e Trailers"
+    },
+    {
+      "id": "sUGUEGsdRMo",
+      "title": "Review: God of War Ragnarök - Vale a Pena?",
+      "url": "https://www.youtube.com/watch?v=sUGUEGsdRMo",
+      "cover": "https://img.youtube.com/vi/sUGUEGsdRMo/maxresdefault.jpg",
+      "category": "Reviews e Análises"
+    },
+    {
+      "id": "ALkMawcMxfg",
+      "title": "Análise Profunda: História de Red Dead Redemption 2",
+      "url": "https://www.youtube.com/watch?v=ALkMawcMxfg",
+      "cover": "https://img.youtube.com/vi/ALkMawcMxfg/maxresdefault.jpg",
+      "category": "Reviews e Análises"
+    },
+    {
+      "id": "dXwVGPYIjHA",
+      "title": "Top Melhores Jogos Indie de 2024",
+      "url": "https://www.youtube.com/watch?v=dXwVGPYIjHA",
+      "cover": "https://img.youtube.com/vi/dXwVGPYIjHA/maxresdefault.jpg",
+      "category": "Listas e Tops"
+    },
+    {
+      "id": "4bH1im_Ws_s",
+      "title": "Os Jogos da Nova Geração (PS5/Xbox/PC)",
+      "url": "https://www.youtube.com/watch?v=4bH1im_Ws_s",
+      "cover": "https://img.youtube.com/vi/4bH1im_Ws_s/maxresdefault.jpg",
+      "category": "Listas e Tops"
+    }
+  ]
+}

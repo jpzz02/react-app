@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  /* Nova fonte mais 'tech' e escura */
+  font-family: 'Consolas', 'Courier New', 'Monospace', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  
+  /* Novo fundo ultra escuro */
+  background-color: #0A0A0A; 
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}

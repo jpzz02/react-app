@@ -1,0 +1,5 @@
+.main {
+    padding-top: 80px; 
+    min-height: calc(100vh - 70px - 80px);
+    background-color: #0A0A0A; /* Fundo principal */
+}

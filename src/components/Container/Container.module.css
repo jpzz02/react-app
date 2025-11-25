@@ -1,0 +1,6 @@
+.container {
+    background-color: #1A1A1A; /* Fundo do container ligeiramente mais claro que o body */
+    margin-top: 30px;
+    padding: 20px;
+    min-height: 50vh;
+}

@@ -1,0 +1,40 @@
+.main {
+    padding-top: 80px; 
+    padding: 20px;
+    min-height: calc(100vh - 80px - 80px); 
+    background-color: #1A1A1A; /* Fundo base */
+    color: #f1f1f1;
+    text-align: center;
+}
+
+.title {
+    font-size: 2.5rem;
+    margin-bottom: 30px; 
+    /* Novo gradiente de cores neon */
+    background: linear-gradient(to right, #FF00FF, #00FFFF);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: 0 0 5px rgba(255, 0, 255, 0.5);
+}
+
+.videoWrapper {
+    max-width: 1200px; 
+    margin: 0 auto;
+    position: relative;
+    padding-bottom: 56.25%; 
+    height: 0; 
+    overflow: hidden;
+    background: #000; 
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.4); /* Efeito de tela/monitor ciano */
+}
+
+.videoWrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%; 
+    height: 100%; 
+    border: none;
+}

@@ -1,0 +1,100 @@
+.header {
+    background-color: #000000; 
+    border-bottom: 2px solid #FF00FF; /* Borda neon de destaque */
+    padding: 0 30px; 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    height: 70px; 
+}
+
+.logo {
+    font-size: 2.2rem; /* Aumentado */
+    font-weight: bold;
+    /* Gradiente Neon */
+    background: linear-gradient(to right, #FF00FF, #00FFFF);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-decoration: none; 
+    letter-spacing: 2px;
+    text-shadow: 0 0 5px #FF00FF; /* Efeito glow */
+}
+
+/* ESTILOS DA BUSCA E NAVEGAÇÃO */
+
+.navContainer { 
+    display: flex;
+    align-items: center;
+    gap: 30px; 
+}
+
+.navLinks { 
+    display: flex;
+    gap: 20px;
+}
+
+.navLinks a {
+    color: #F1F1F1;
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: background-color 0.2s, color 0.2s, text-shadow 0.2s;
+}
+
+.navLinks a:hover,
+.navLinks a.active {
+    background-color: #222222;
+    color: #FF00FF; /* Cor de destaque neon */
+    text-shadow: 0 0 5px #FF00FF; /* Efeito glow no hover/ativo */
+}
+
+/* --- ESTILOS DA BUSCA --- */
+
+.searchContainer {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.searchInput {
+    background-color: #222222;
+    border: 1px solid #444;
+    border-radius: 4px;
+    color: #00FFFF; /* Cor do texto de busca ciano */
+    padding: 8px 12px 8px 35px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+.searchInput::placeholder {
+    color: #888;
+}
+
+.searchInput:focus {
+    background-color: #1A1A1A;
+    border-color: #00FFFF; /* Foco ciano */
+    box-shadow: 0 0 8px rgba(0, 255, 255, 0.5); /* Efeito glow */
+}
+
+.searchIcon {
+    position: absolute;
+    left: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    color: #F1F1F1;
+}
+
+.searchIcon svg {
+    width: 18px;
+    height: 18px;
+}

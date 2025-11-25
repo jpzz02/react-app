@@ -1,0 +1,35 @@
+.main {
+    padding-top: 80px; 
+    padding: 20px;
+    min-height: calc(100vh - 70px - 80px); 
+    background-color: #0A0A0A; /* Fundo principal */
+    color: #f1f1f1;
+    text-align: center;
+}
+
+.title {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    /* Novo gradiente de cores neon */
+    background: linear-gradient(to right, #FF00FF, #00FFFF);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: 0 0 5px rgba(255, 0, 255, 0.5);
+}
+
+.content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+    line-height: 1.6;
+    background-color: #1A1A1A; /* Fundo do bloco */
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #FF00FF;
+}
+
+.content ul {
+    list-style-type: '🎮 ';
+    padding-left: 20px;
+}

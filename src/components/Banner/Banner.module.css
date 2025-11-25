@@ -1,0 +1,35 @@
+/* ... mantenha o restante do código anterior ... */
+
+.banner {
+    background-color: #1A1A1A; 
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around; 
+    color: white;
+    padding: 20px;
+    border-bottom: 3px solid #FF00FF; 
+    flex-wrap: wrap; 
+    position: relative; 
+    overflow: hidden; 
+}
+
+/* ... mantenha os estilos do .slogan ... */
+
+.logo {
+    /* Garante que o container da logo não estique demais */
+    flex: 1;
+    display: flex;
+    justify-content: center; /* Centraliza a logo no espaço dela */
+    min-width: 250px; /* Tamanho mínimo para não sumir em telas pequenas */
+}
+
+/* AQUI ESTÁ A CORREÇÃO DO TAMANHO */
+.logoImage {
+    max-width: 350px; /* Define um limite de tamanho (pode diminuir para 300px se preferir) */
+    width: 100%;      /* Faz a imagem se adaptar se a tela for menor que 350px */
+    height: auto;     /* Mantém a proporção da imagem */
+    filter: drop-shadow(0 0 15px rgba(0, 255, 255, 0.3)); /* Adiciona um brilho neon atrás da imagem */
+}
+
+/* ... mantenha os media queries do final ... */
